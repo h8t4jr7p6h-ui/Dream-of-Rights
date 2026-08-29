@@ -1,1 +1,1 @@
-# Dream-of-Rights
+# dream of rights
